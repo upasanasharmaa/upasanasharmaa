@@ -60,10 +60,11 @@ I practice problem solving regularly on **LeetCode** and **GeeksforGeeks**.
 
 </div>
 
-## 🌿 GeeksforGeeks Stats
 <div align="center">
 
-![GeeksforGeeks Stats](https://gfg-stats.vercel.app/api?username=upas03sixji)
+| Platform | Username | Problems Solved | Coding Score |
+|:--------:|:--------:|:---------------:|:------------:|
+| [GeeksforGeeks](https://www.geeksforgeeks.org/profile/upas03sixji) | upas03sixji | 0 | 0 |
 
 </div>
 
