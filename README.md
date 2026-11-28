@@ -1,4 +1,4 @@
-## Hi there 👋
+333## Hi there 👋
 
 <!--
 **upasanasharmaa/upasanasharmaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -50,12 +50,20 @@ I practice problem solving regularly on **LeetCode** and **GeeksforGeeks**.
 ![Stats](https://github-readme-stats.vercel.app/api?username=upasanasharmaa&show_icons=true&theme=tokyonight&hide_border=true)
 ![Streak](https://streak-stats.demolab.com?user=upasanasharmaa&theme=tokyonight&hide_border=true)
 
+
 </div>
 
 ## 🧩 LeetCode Stats
 <div align="center">
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/upas03sharma?theme=dark&font=JetBrains%20Mono&ext=heatmap)
+
+</div>
+
+## 🌿 GeeksforGeeks Stats
+<div align="center">
+
+![GeeksforGeeks Stats](https://gfg-stats.vercel.app/api?username=upas03sixji)
 
 </div>
 
